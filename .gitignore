@@ -1,0 +1,4 @@
+waves/
+logs/
+*.vcd
+*.vvp
