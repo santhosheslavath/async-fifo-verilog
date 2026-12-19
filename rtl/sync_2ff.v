@@ -1,12 +1,12 @@
 `timescale 1ns/1ps
-// -----------------------------------------------------------------------------
+
 // sync_2ff : two-flop synchronizer
 //
-// Brings a signal from another clock domain into 'clk'. The first flop may go
-// metastable; the second flop gives it one full clock period to resolve.
-// ONLY safe for signals that change one bit at a time (e.g. Gray-coded
-// pointers) -- never use it on a multi-bit binary bus.
-// -----------------------------------------------------------------------------
+// Brings a signal from another clock domain into 'clk'. The first flop may go metastable.
+// The second flop gives it one full clock period to resolve.
+// Only safe for signals that change one bit at a time (e.g. Gray-coded pointers).
+// -- never use it on a multi-bit binary bus.
+
 module sync_2ff #(
     parameter WIDTH = 1
 ) (
