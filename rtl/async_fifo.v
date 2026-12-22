@@ -11,7 +11,7 @@
 //         +--------------> fifo_mem <------------------+
 //
 // DEPTH = 2**ADDR_WIDTH. 'wfull' is valid in wclk, 'rempty' in rclk.
-// Both flags are registered and conservative (see README / theory notes).
+// Both flags are registered and conservative.
 // Each domain has its own active-low asynchronous reset; assert both together.
 // -----------------------------------------------------------------------------
 module async_fifo #(
