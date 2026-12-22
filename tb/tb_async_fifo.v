@@ -207,17 +207,17 @@ module tb_async_fifo;
         wprob = 50; rprob = 50; total = 1000; wseed = 1; rseed = 2;
         vcdfile = "waves/async_fifo.vcd";
         // overrides from command line
-        dummy = $value$plusargs("WT=%f",    wt);
-        dummy = $value$plusargs("RT=%f",    rt);
-        dummy = $value$plusargs("WOFF=%f",  woff);
-        dummy = $value$plusargs("ROFF=%f",  roff);
+        dummy = $value$plusargs("WT=%f", wt);
+        dummy = $value$plusargs("RT=%f", rt);
+        dummy = $value$plusargs("WOFF=%f", woff);
+        dummy = $value$plusargs("ROFF=%f", roff);
         dummy = $value$plusargs("WPROB=%d", wprob);
         dummy = $value$plusargs("RPROB=%d", rprob);
         dummy = $value$plusargs("TOTAL=%d", total);
         dummy = $value$plusargs("WSEED=%d", wseed);
         dummy = $value$plusargs("RSEED=%d", rseed);
-        dummy = $value$plusargs("VCD=%s",   vcdfile);
-        csv_en = $value$plusargs("CSV=%s",  csvfile);
+        dummy = $value$plusargs("VCD=%s", vcdfile);
+        csv_en = $value$plusargs("CSV=%s", csvfile);
         if (csv_en) begin
             fd = $fopen(csvfile, "w");
             if (fd == 0) csv_en = 1'b0;
